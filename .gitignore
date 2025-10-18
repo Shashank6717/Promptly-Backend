@@ -1,0 +1,8 @@
+.env
+req.http
+
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
